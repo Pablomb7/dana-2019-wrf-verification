@@ -6,6 +6,8 @@
 
 Final-year project, BSc in Physics, University of Alicante (2025–2026). Author: Pablo Micó Blesa.
 
+📄 **[Read the full thesis (PDF, 63 pages, in Spanish)](reports/TFG_Pablo_Mico_Blesa.pdf)**
+
 ![Accumulated precipitation and wind, both experiments](reports/animations/Fig1_precip_viento_comparativa.gif)
 
 ## The question
@@ -71,6 +73,7 @@ dana-2019-wrf-verification/
 ├── scripts/                 # the 25 analysis scripts of the thesis
 ├── tests/                   # pytest suite (also checks no script has a hard-coded path)
 ├── reports/
+│   ├── TFG_Pablo_Mico_Blesa.pdf  # the full thesis (Spanish)
 │   ├── figures/             # result figures (+ the script that draws them)
 │   └── animations/          # 14 animations of the simulations (see its README)
 ├── data/README.md           # where to get the data (not versioned)
