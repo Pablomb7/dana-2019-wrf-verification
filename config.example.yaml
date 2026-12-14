@@ -1,0 +1,6 @@
+# Copy to config.yaml and edit. Relative paths are relative to the repository root.
+exp_001: data/wrf/EXP_001        # wrfout_d01_*/wrfout_d02_* files, standard SST
+exp_002: data/wrf/EXP_002        # wrfout files, 5 km SST
+aemet_dir: data/aemet
+rocio_file: data/aemet/sfcan20190101a20191231_rot_mask.nc   # AEMET ROCIO daily precipitation grid
+stations_dir: data/aemet/estaciones                         # station daily precipitation files
