@@ -22,8 +22,13 @@ for i in range(len(days)):
     change = 100 * (mae_exp002[i] - mae_exp001[i]) / mae_exp001[i]
     top = max(mae_exp001[i], mae_exp002[i])
     ax.text(x[i], top + 1.2, f"{change:+.1f}%\n{p_values[i]}", ha="center", fontsize=9)
-ax.set(xticks=x, xticklabels=days, ylabel="Mean absolute error (mm)", ylim=(0, 48),
-       title="Rainfall error at AEMET stations, September 2019 DANA")
+ax.set(
+    xticks=x,
+    xticklabels=days,
+    ylabel="Mean absolute error (mm)",
+    ylim=(0, 48),
+    title="Rainfall error at AEMET stations, September 2019 DANA",
+)
 ax.legend(frameon=False, loc="upper left")
 fig.tight_layout()
 out = Path(__file__).parent / "figures" / "mae_by_day.png"
