@@ -18,4 +18,3 @@ Animations of the two WRF experiments, 11–14 September 2019.
 | [comparativa_sh_d02.gif](comparativa_sh_d02.gif) | Sensible heat flux, both experiments |
 | [diferencia_precipitacion_d01.gif](diferencia_precipitacion_d01.gif) | Precipitation difference, 9 km domain |
 | [diferencia_precipitacion_horaria_d01.gif](diferencia_precipitacion_horaria_d01.gif) | Hourly precipitation difference, 9 km domain |
-| [gif_wetterzentrale_500hPa_Geopotencial.gif](gif_wetterzentrale_500hPa_Geopotencial.gif) | Observed 500 hPa geopotential (reanalysis, Wetterzentrale) |

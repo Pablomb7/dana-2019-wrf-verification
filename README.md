@@ -72,7 +72,7 @@ dana-2019-wrf-verification/
 ├── tests/                   # pytest suite (also checks no script has a hard-coded path)
 ├── reports/
 │   ├── figures/             # result figures (+ the script that draws them)
-│   └── animations/          # 15 animations of the simulations (see its README)
+│   └── animations/          # 14 animations of the simulations (see its README)
 ├── data/README.md           # where to get the data (not versioned)
 └── config.example.yaml
 ```
